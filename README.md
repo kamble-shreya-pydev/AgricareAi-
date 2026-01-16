@@ -61,10 +61,27 @@ This project was built as part of my learning journey and focuses on practical f
 
 ### Backend
 ```bash
+
+### Prerequisites
+- Python **3.9+**
+- Node.js **18+**
+- npm
+
+---
+
+### Backend Setup
+
+```bash
 cd backend
 pip install -r requirements.txt
 python app.py
 
+---
+
+Frontend Setup
+
 cd frontend
 npm install
 npm start
+The frontend will run on http://localhost:3000.
+
